@@ -1,0 +1,20 @@
+{
+  "name": "octra-wasm-cli",
+  "version": "1.0.0",
+  "description": "Octra FHE WASM CLI Client",
+  "main": "cli.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx cli.ts",
+    "dev": "tsx watch cli.ts"
+  },
+  "dependencies": {
+    "bs58": "^6.0.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
